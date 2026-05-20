@@ -1,0 +1,7 @@
+version: "3.8"
+services:
+  mock_fix:
+    image: alpine/socat
+    command: tcp-listen:7001,reuseaddr,fork -
+    ports:
+      - "7001:7001"

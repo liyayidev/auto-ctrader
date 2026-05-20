@@ -1,0 +1,23 @@
+# Connection
+connection:
+  host: "demo-uk-eqx-01.p.c-trader.com"
+  port: 5211
+  use_ssl: true
+  username: "demo.ctrader.5821394"
+  password: "2RR.-*XEqbi*#&9"
+  heartbeat_interval: 30
+
+# Trading
+trading:
+  account_id: 5821394
+  default_symbol: 1
+
+# Risk
+risk:
+  max_order_size: 1.0
+  max_position_size: 5.0
+
+# Logging
+logging:
+  level: INFO
+  json: true

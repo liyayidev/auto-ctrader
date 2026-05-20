@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: ctrader_fix_trading
+Version: 0.1.0
+Summary: cTrader FIX 4.4 automated trading system
+Requires-Dist: structlog>=22.0.0
+Requires-Dist: PyYAML>=6.0
+Requires-Dist: cryptography>=40.0
+Requires-Dist: pytest>=7.0
+Requires-Dist: pytest-asyncio>=0.20
+Dynamic: requires-dist
+Dynamic: summary
